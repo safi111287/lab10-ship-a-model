@@ -1,0 +1,5 @@
+Startup: Stationwatch serving v0002 at http://127.0.0.1:7860
+Inputs (hour, weekday, temp_c, rain_mm, capacity, bikes_now, event_nearby, minutes_since_restock): (8, 2, 18.0, 0.0, 23, 3, 1, 480)
+Prediction: 0.822197; 82.2% risk · Review before dispatch · Threshold 40%
+Out-of-range input (hour=23): Hour must be between 5 and 22.
+Unknown version (MODEL_VERSION=v9999): Stationwatch cannot start: Model version 'v9999' not found. Available versions: v0001, v0002.
